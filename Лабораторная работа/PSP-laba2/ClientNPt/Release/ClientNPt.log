@@ -1,0 +1,8 @@
+﻿  main.cpp
+C:\ФИТ\Лабораторные работы\5 сем\ПСП\Лабораторная работа 2-4\PSP-laba2\ClientNPt\main.cpp(26,9): warning C4101: rdB: неиспользованная локальная переменная
+  Создание кода
+  3 of 96 functions ( 3.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  ClientNPt.vcxproj -> C:\ФИТ\Лабораторные работы\5 сем\ПСП\Лабораторная работа 2-4\PSP-laba2\Release\ClientNPt.exe

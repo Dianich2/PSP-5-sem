@@ -1,0 +1,9 @@
+﻿  main.cpp
+C:\ФИТ\Лабораторные работы\5 сем\ПСП\Лабораторная работа 2-4\PSP-laba2\ClientT\main.cpp(70,4): warning C4101: num: неиспользованная локальная переменная
+  Создание кода
+  1 of 102 functions ( 1.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+Functions.lib(Functions.obj) : warning LNK4020: запись типа в "c:\фит\лабораторные работы\5 сем\псп\лабораторная работа 2-4\psp-laba2\release\Functions.pdb" повреждена; некоторые символы и типы могут быть недоступными из отладчика
+  ClientT.vcxproj -> C:\ФИТ\Лабораторные работы\5 сем\ПСП\Лабораторная работа 2-4\PSP-laba2\Release\ClientT.exe
